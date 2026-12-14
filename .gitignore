@@ -1,0 +1,4 @@
+/target/
+config.toml
+!.cargo/config.toml
+*.log
